@@ -1,0 +1,9 @@
+{
+  "name": "robloxai",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@tensorflow/tfjs": "^4.10.0"
+  }
+}
